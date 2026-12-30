@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://stat155.berkeley.edu/fall-2026/syllabus.html</loc>
-    <lastmod>2026-12-29T19:49:10.864Z</lastmod>
-  </url>
-  <url>
     <loc>https://stat155.berkeley.edu/fall-2026/index.html</loc>
-    <lastmod>2026-12-29T19:49:10.849Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stat155.berkeley.edu/fall-2026/license.html</loc>
-    <lastmod>2026-12-29T19:49:10.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stat155.berkeley.edu/fall-2026/skills/make-notes/SKILL.html</loc>
-    <lastmod>2026-12-29T19:49:10.864Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stat155.berkeley.edu/fall-2026/staff.html</loc>
-    <lastmod>2026-12-29T19:49:10.864Z</lastmod>
-  </url>
-  <url>
-    <loc>https://stat155.berkeley.edu/fall-2026/calendar.html</loc>
-    <lastmod>2026-12-29T19:49:10.842Z</lastmod>
+    <lastmod>2026-12-30T23:38:38.539Z</lastmod>
   </url>
   <url>
     <loc>https://stat155.berkeley.edu/fall-2026/data.html</loc>
-    <lastmod>2026-12-29T19:49:10.842Z</lastmod>
+    <lastmod>2026-12-30T23:38:38.531Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stat155.berkeley.edu/fall-2026/skills/make-notes/SKILL.html</loc>
+    <lastmod>2026-12-30T23:38:38.555Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stat155.berkeley.edu/fall-2026/syllabus.html</loc>
+    <lastmod>2026-12-30T23:38:38.555Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stat155.berkeley.edu/fall-2026/license.html</loc>
+    <lastmod>2026-12-30T23:38:38.554Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stat155.berkeley.edu/fall-2026/calendar.html</loc>
+    <lastmod>2026-12-30T23:38:38.531Z</lastmod>
+  </url>
+  <url>
+    <loc>https://stat155.berkeley.edu/fall-2026/staff.html</loc>
+    <lastmod>2026-12-30T23:38:38.555Z</lastmod>
   </url>
 </urlset>
